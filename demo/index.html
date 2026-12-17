@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>湖畔来信 · 01</title>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0; min-height:100svh; display:grid; place-items:center; padding:5vw;
+    font-family:system-ui,sans-serif; background:#f4efe6; color:#173c41;
+    --sky:#ff9875; --horizon:#ffe2a6; --water:#58aaa5; --peak:#c77261; --hill:#39676d; --ink:#113d46}
+  body.night {background:#111d32; color:#eff1df; --sky:#192b61; --horizon:#967bb3; --water:#265780;
+    --peak:#49487a; --hill:#263765; --ink:#0e213f}
+  main {width:min(100%,840px)}
+  header,footer {display:flex; align-items:center; justify-content:space-between; gap:1rem}
+  header {margin-bottom:18px; font:600 12px monospace; letter-spacing:.15em}
+  svg {display:block; width:100%; height:clamp(245px,48vw,420px); border-radius:16px}
+  footer {margin-top:24px; flex-wrap:wrap}
+  h1 {margin:0; font:600 clamp(30px,5vw,48px) serif; letter-spacing:.08em}
+  p {margin:8px 0 0; font-size:15px; line-height:1.6}
+  button {font:inherit; color:inherit; background:transparent; border:1px solid; padding:12px 22px;
+    border-radius:30px; cursor:pointer}
+  button:hover {background:#79969626}
+  #stars,.night #birds {display:none}
+  .night #stars {display:block}
+</style>
+</head>
+<body>
+<main>
+  <header><span>LAKESIDE POSTCARD</span><span>NO. 01</span></header>
+  <svg viewBox="0 0 840 420" preserveAspectRatio="xMidYMid slice" aria-label="远山与湖面上的一叶帆船" role="img">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1">
+        <stop stop-color="var(--sky)"/><stop offset="1" stop-color="var(--horizon)"/>
+      </linearGradient>
+      <linearGradient id="lake" x2="0" y2="1">
+        <stop stop-color="var(--horizon)"/><stop offset="1" stop-color="var(--water)"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#sky)" d="M0 0h840v248H0z"/>
+    <circle cx="485" cy="136" r="61" fill="#fff7cf"/>
+    <path id="stars" stroke="white" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 59 0 89" d="M35 44l760 27M90 88l315 -69M160 25l178 101M590 123l210 -107"/>
+    <path id="birds" fill="none" stroke="var(--ink)" stroke-width="3" d="M302 98q10 -2 17 7q5 -11 15 -13m13 -13q7 0 12 6q4 -8 11 -9"/>
+    <path fill="var(--peak)" d="M0 150L149 91 335 193 392 170 470 198 640 121 840 175V250H0z"/>
+    <path fill="var(--hill)" d="M0 118Q126 134 285 214L387 242Q570 219 699 151L840 100V250H0z"/>
+    <path fill="var(--ink)" d="M0 175Q65 165 230 239L330 248H0zM840 147Q751 163 649 224L553 248H840z"/>
+    <path fill="url(#lake)" d="M0 248h840v172H0z"/>
+    <path stroke="#fff5c4" stroke-width="4" stroke-linecap="round" d="M432 252h112m-100 9h74m-52 11h55m-91 12h67m-26 13h66m-87 15h49m-17 17h33m-65 19h45m-12 20h27"/>
+    <path fill="#fff8e8" d="M370 215v95h-60zM377 241v69h31z"/>
+    <path fill="var(--ink)" d="M298 315h122l-16 14h-91z"/>
+    <path stroke="var(--hill)" stroke-width="3" opacity=".6" d="M280 337h118m-86 10h105M20 288h201m-114 22h66m430 22h130m-49 30h124M99 385h132"/>
+  </svg>
+  <footer>
+    <div><h1>湖畔来信</h1><p>风把帆吹向远山，也把今天慢慢翻过去。</p></div>
+    <button type="button">看夜景 ☾</button>
+  </footer>
+</main>
+<script>
+  const button = document.querySelector('button');
+  button.onclick = () => {
+    const night = document.body.classList.toggle('night');
+    button.textContent = night ? '看日落 ☀' : '看夜景 ☾';
+  };
+</script>
+</body>
+</html>
