@@ -183,3 +183,141 @@ h1 span { color: var(--rust); }
 @media print {
   .day-photos figure { break-inside: avoid; }
 }
+
+.route-map {
+  --map-paper: #f3f1e7;
+  padding: clamp(.65rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line);
+  background: #ebe9dc;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+}
+.route-map-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .85rem;
+  margin-bottom: .85rem;
+}
+.route-map-header h3 { font-size: clamp(1.15rem, 2.5vw, 1.65rem); }
+.route-26 { --route-color: #8e401e; }
+.route-27 { --route-color: #23604e; }
+.route-28 { --route-color: #315488; }
+.route-29 { --route-color: #744765; }
+.route-filters:not([hidden]) { display: flex; flex-wrap: wrap; gap: .3rem; }
+.route-filters button {
+  padding: .34rem .63rem;
+  border: 1px solid var(--route-color, #6b7870);
+  border-radius: 20px;
+  background: var(--map-paper);
+  color: var(--route-color, var(--green));
+  font: 700 .82rem/1.2 var(--sans);
+  cursor: pointer;
+}
+.route-filters button[aria-pressed="true"] {
+  background: var(--route-color, var(--green));
+  color: #fff;
+}
+.route-filters button:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.map-drawing { display: block; width: 100%; max-width: 810px; height: auto; margin-inline: auto; }
+.map-place { fill: #4c655d; font-size: 25px; font-weight: 700; }
+.map-north { fill: #555d52; font-size: 17px; font-weight: 700; }
+.route-line { fill: none; stroke: var(--route-color); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.route-ride { stroke-dasharray: 8 8; }
+.route-stop { fill: #fffdf6; stroke: var(--route-color); stroke-width: 3; }
+.route-label {
+  fill: var(--route-color);
+  paint-order: stroke;
+  stroke: var(--map-paper);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  font-size: 18px;
+  font-weight: 750;
+}
+.route-start { fill: var(--route-color); }
+.route-badge rect { fill: var(--route-color); }
+.route-badge text { fill: #fff; font-size: 16px; font-weight: 750; }
+.route-muted { opacity: .36; }
+.route-map figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .35rem 1rem;
+  margin-top: .75rem;
+  font-size: .83rem;
+  color: var(--muted);
+}
+.map-key { display: inline-flex; gap: .9rem; }
+.map-key span { display: inline-flex; gap: .32rem; align-items: center; }
+.map-key span::before { content: ""; width: 1.4em; border-top: 2px solid currentColor; }
+.map-key span:first-child::before { width: .55em; height: .55em; border: 0; border-radius: 50%; background: currentColor; }
+.map-key span:last-child::before { border-top-style: dashed; }
+
+.day-food {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: #efeade;
+  border-radius: 10px;
+}
+.day-food h4, .day-food h5 {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.35;
+}
+.day-food h4 { margin-bottom: .9rem; font-size: 1.3rem; }
+.day-food h5 { font-size: 1.12rem; }
+.meal {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr);
+  gap: 1rem;
+  align-items: start;
+}
+.meal + .meal {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.meal figure { border-radius: 5px; overflow: hidden; }
+.meal img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.meal figcaption, .meal-address { font-size: .82rem; color: var(--muted); }
+.meal-time { color: var(--rust); font-size: .78rem; font-weight: 700; margin-bottom: .2rem; }
+.meal-address { margin-top: .2rem; }
+.meal div p + p { margin-top: .4rem; }
+.meal div a { display: inline-block; margin: .35rem .65rem 0 0; font-size: .84rem; }
+@media (max-width: 520px) {
+  .meal { grid-template-columns: 1fr; gap: .55rem; }
+}
+@media print {
+  .route-filters, .route-filters:not([hidden]) { display: none; }
+  .route-map, .meal { break-inside: avoid; }
+  .route-muted { opacity: 1; }
+}
+
+.map-viewport { overflow-x: auto; }
+.map-viewport:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.map-zoom { display: none; }
+@media screen and (max-width: 720px) {
+  .map-viewport.map-zoomed .map-drawing { min-width: 680px; }
+  .map-zoom:not([hidden]) {
+    display: inline-block;
+    border: 0;
+    background: transparent;
+    color: var(--green);
+    padding: .35rem;
+    font: 700 .84rem/1.2 var(--sans);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    cursor: pointer;
+  }
+  .route-filters { flex-basis: 100%; }
+  .map-zoom:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+}

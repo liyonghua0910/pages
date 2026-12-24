@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4eb">
-  <meta name="description" content="2026 年 12 月 26–29 日杭州四日慢游。走西湖南线、逛西溪湿地、看灵隐飞来峰与龙井茶园，最后从吴山走回老城。">
+  <meta name="description" content="2026 年 12 月 26–29 日杭州四日慢游。四日路线地图与每天的顺路美食。走西湖南线、逛西溪湿地、看灵隐飞来峰与龙井茶园，最后从吴山走回老城。">
   <title>杭州，慢慢走｜冬日四日游</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -35,6 +35,105 @@
     <section id="route" class="section" aria-labelledby="route-title">
       <h2 id="route-title">四日路线</h2>
       <p class="intro">按 26 日下午抵达、29 日午后返程来排。每天列出建议时段和走路时间，雨天可以就近改走备选。配图为沿途地点实景，拍摄年份和季节各异。</p>
+      <figure class="route-map" aria-labelledby="route-map-title">
+        <div class="route-map-header">
+          <h3 id="route-map-title">四日路线地图</h3>
+          <button class="map-zoom" type="button" aria-pressed="false" aria-controls="map-viewport" hidden>放大地图</button>
+          <div class="route-filters" role="group" aria-label="高亮日期" hidden>
+            <button type="button" data-route="all" aria-pressed="true">全部</button>
+            <button type="button" data-route="26" class="route-26" aria-pressed="false">12.26</button>
+            <button type="button" data-route="27" class="route-27" aria-pressed="false">12.27</button>
+            <button type="button" data-route="28" class="route-28" aria-pressed="false">12.28</button>
+            <button type="button" data-route="29" class="route-29" aria-pressed="false">12.29</button>
+          </div>
+        </div>
+        <div class="map-viewport" id="map-viewport">
+          <svg class="map-drawing" viewBox="0 0 680 450" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">杭州四日步行与乘车路线示意图</title>
+            <desc id="map-desc">西溪湿地位于图左上，灵隐和龙井在西湖以西，第一天沿西湖南岸自东向西，第四天在西湖东南的吴山与老城步行。虚线代表第三天从灵隐乘车到龙井。各站完整顺序见下方每天的行程。</desc>
+            <rect width="680" height="450" rx="12" fill="#f3f1e7"/>
+            <path d="M16 213Q76 204 115 219T213 212Q269 196 315 217L333 266Q318 309 346 372L395 450H0V250Z" fill="#e4eadc"/>
+            <path d="M0 35Q99 10 168 34T235 91Q219 143 190 162Q161 221 96 207T0 178Z" fill="#e0e9d8"/>
+            <path d="M32 143Q65 162 88 136T143 124Q171 131 180 101T216 57M18 80Q42 117 73 92T122 98Q154 104 162 72T196 42M56 182Q78 167 98 170T143 166Q167 149 184 154" fill="none" stroke="#aed0cb" stroke-width="5" stroke-linecap="round"/>
+            <path d="M410 164Q438 153 458 171Q472 183 493 187Q510 193 517 207L524 247Q531 268 509 281Q505 291 507 302Q489 322 464 320Q447 319 439 329Q422 346 405 332Q389 320 371 321Q347 322 344 304Q347 285 337 275Q325 263 336 243Q344 228 362 225Q382 223 380 210L385 185Q389 174 410 164Z" fill="#c6ddd7" stroke="#a0c4bd" stroke-width="2"/>
+            <path d="M384 211Q386 249 374 280T377 319M398 182Q426 198 455 201" fill="none" stroke="#f4f1df" stroke-width="4" stroke-linecap="round"/>
+            <path d="M590 277Q648 317 680 309V345Q620 343 579 300Z" fill="#e6eadb" opacity=".65"/>
+            <text class="map-place" x="23" y="38">西溪湿地</text>
+            <text class="map-place" x="428" y="263" text-anchor="middle">西湖</text>
+            <text class="map-place" x="584" y="195" text-anchor="middle">杭州市区</text>
+            <path d="M635 80V47m-6 9 6-9 6 9" fill="none" stroke="#555d52" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <text class="map-north" x="635" y="37" text-anchor="middle">北</text>
+
+            <g data-map-route="27" class="route-27">
+              <path class="route-line" d="M133 71L120 114Q120 132 102 143L101 179"/>
+              <circle class="route-stop route-start" cx="133" cy="71" r="6"/>
+              <circle class="route-stop" cx="113" cy="135" r="5"/>
+              <circle class="route-stop" cx="101" cy="179" r="6"/>
+              <text class="route-label" x="64" y="66">北门</text>
+              <text class="route-label" x="64" y="129">福堤</text>
+              <text class="route-label" x="116" y="186">河渚街</text>
+              <g class="route-badge" transform="translate(149 42)">
+                <rect width="106" height="28" rx="14"/>
+                <text x="53" y="20" text-anchor="middle">12.27 往返</text>
+              </g>
+            </g>
+
+            <g data-map-route="28" class="route-28">
+              <path class="route-line" d="M259 237L232 249L223 269"/>
+              <path class="route-line route-ride" d="M223 269Q254 289 257 313T271 347"/>
+              <path class="route-line" d="M271 347L249 398"/>
+              <circle class="route-stop route-start" cx="259" cy="237" r="6"/>
+              <circle class="route-stop" cx="232" cy="249" r="5"/>
+              <circle class="route-stop" cx="223" cy="269" r="6"/>
+              <circle class="route-stop" cx="271" cy="347" r="6"/>
+              <circle class="route-stop" cx="249" cy="398" r="6"/>
+              <text class="route-label" x="155" y="259">飞来峰</text>
+              <text class="route-label" x="148" y="286">灵隐寺</text>
+              <text class="route-label" x="185" y="356">龙井村</text>
+              <text class="route-label" x="205" y="425">茶园</text>
+              <g class="route-badge" transform="translate(195 199)">
+                <rect width="69" height="28" rx="14"/>
+                <text x="34.5" y="20" text-anchor="middle">12.28</text>
+              </g>
+            </g>
+
+            <g data-map-route="26" class="route-26">
+              <path class="route-line" d="M493 343Q459 340 435 355L400 355L362 371"/>
+              <circle class="route-stop route-start" cx="493" cy="343" r="6"/>
+              <circle class="route-stop" cx="435" cy="355" r="5"/>
+              <circle class="route-stop" cx="400" cy="355" r="5"/>
+              <circle class="route-stop" cx="362" cy="371" r="6"/>
+              <text class="route-label" x="443" y="387">长桥</text>
+              <text class="route-label" x="367" y="338">花港观鱼</text>
+              <text class="route-label" x="309" y="394">浴鹄湾</text>
+              <g class="route-badge" transform="translate(420 401)">
+                <rect width="69" height="28" rx="14"/>
+                <text x="34.5" y="20" text-anchor="middle">12.26</text>
+              </g>
+            </g>
+
+            <g data-map-route="29" class="route-29">
+              <path class="route-line" d="M588 345L563 350L536 358L563 350L588 345L596 391Q610 402 617 386L617 329L602 317"/>
+              <circle class="route-stop route-start" cx="588" cy="345" r="6"/>
+              <circle class="route-stop" cx="536" cy="358" r="6"/>
+              <circle class="route-stop" cx="596" cy="391" r="6"/>
+              <circle class="route-stop" cx="602" cy="317" r="6"/>
+              <text class="route-label" x="513" y="386">吴山</text>
+              <text class="route-label" x="561" y="330">鼓楼</text>
+              <text class="route-label" x="571" y="421">大马弄</text>
+              <text class="route-label" x="611" y="313">河坊街</text>
+              <g class="route-badge" transform="translate(557 266)">
+                <rect width="69" height="28" rx="14"/>
+                <text x="34.5" y="20" text-anchor="middle">12.29</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <figcaption>
+          <span>位置与路线示意，局部间距有调整，步行导航请用当天的高德入口。</span>
+          <span class="map-key"><span>起点</span><span>步行</span><span>乘车</span></span>
+        </figcaption>
+      </figure>
       <nav class="day-nav" aria-label="按日期跳转">
         <a href="#day-26"><time datetime="2026-12-26">12.26 周六</time><strong>西湖西南岸</strong></a>
         <a href="#day-27"><time datetime="2026-12-27">12.27 周日</time><strong>西溪湿地</strong></a>
@@ -51,7 +150,7 @@
         <div class="day-body">
           <p class="path">长桥公园 → 苏堤南口 → 花港观鱼 → 浴鹄湾</p>
           <p><strong>13:30–15:00</strong> 放好行李，导航到长桥公园，从湖对岸看雷峰塔。沿南山路往西，经苏堤南口进花港观鱼，到红鱼池和池边亭廊走一圈。</p>
-          <p><strong>15:00–16:45</strong> 从花港观鱼西门走杨公堤，到浴鹄湾看霁虹桥和水岸。多留一点时间在湾里慢慢走，天黑前出景区。晚饭回住处附近吃片儿川。若下午到得晚，从花港观鱼开始走。</p>
+          <p><strong>15:00–16:45</strong> 从花港观鱼西门走杨公堤，到浴鹄湾看霁虹桥和水岸。多留一点时间在湾里慢慢走，天黑前出景区。晚饭可回湖滨吃片儿川。若下午到得晚，从花港观鱼开始走。</p>
           <p class="backup"><strong>雨天备选</strong> 改去玉皇山路的中国丝绸博物馆，雨停后从长桥看一眼西湖。<a class="ref" href="https://www.chinasilkmuseum.com/cgjyy/index_6.aspx">丝博参观指南 ↗</a></p>
           <a class="map" href="https://uri.amap.com/search?keyword=杭州长桥公园&amp;city=杭州">高德地图 · 长桥公园 ↗</a>
           <div class="day-photos">
@@ -68,6 +167,23 @@
               <figcaption>浴鹄湾 · 霁虹桥</figcaption>
             </figure>
           </div>
+          <section class="day-food" aria-labelledby="food-26">
+            <h4 id="food-26">这天吃什么</h4>
+            <div class="meal">
+              <figure>
+                <img src="pianerchuan.jpg" width="960" height="640" alt="奎元馆片儿川，汤面上有雪菜和笋片" loading="lazy">
+                <figcaption>奎元馆片儿川 · 实拍</figcaption>
+              </figure>
+              <div>
+                <p class="meal-time">晚饭 · 回湖滨时</p>
+                <h5>奎元馆（解放路店）</h5>
+                <p class="meal-address">上城区解放路 154 号</p>
+                <p>点一碗<strong>片儿川</strong>。雪菜、笋片和肉片做汤底，湖边走凉了，吃碗热的刚好。浴鹄湾出来可以乘车过去。</p>
+                <a href="https://ditu.amap.com/place/B023B08YIW">查位置 ↗</a>
+                <a href="https://gs.ctrip.com/html5/you/foods/fooddetail/100065/253643.html">店铺与菜品 ↗</a>
+              </div>
+            </div>
+          </section>
         </div>
       </article>
 
@@ -80,7 +196,7 @@
         <div class="day-body">
           <p class="path">西溪湿地北门 → 福堤 → 河渚街 → 北门</p>
           <p><strong>10:00–12:30</strong> 坐地铁 19 号线到西溪湿地北站，从文二西路北门上福堤，沿塘边走到河渚街。水面开阔处可以放慢脚步，看河汊、鱼塘和岸边的鸟。芦花已近尾季，水色和冬树是这趟更稳妥的看点。<a class="ref" href="https://xixishidi.cn/blog/611.html">西溪湿地 12 月近况 ↗</a></p>
-          <p><strong>12:30–14:30</strong> 河渚街坐下来吃午饭，饭后再沿福堤回北门。福堤本身是免费公共游览区域，临时想坐船或进入收费片区，再查园区当日票务。想吃应季羊肉，可以留到回城晚饭。</p>
+          <p><strong>12:30–14:30</strong> 在河渚街的蒋村酒楼吃午饭，饭后再沿福堤回北门。福堤本身是免费公共游览区域，临时想坐船或进入收费片区，再查园区当日票务。想吃应季羊肉，可以留到回城晚饭。</p>
           <p class="backup"><strong>雨天备选</strong> 改到西溪天堂一侧的中国湿地博物馆。它和北门分在湿地两侧，直接导航到馆。<a class="ref" href="https://edu.hangzhou.com.cn/2024rdzt/zdagzyjd/content/content_8765104.html">湿地博物馆开放信息 ↗</a></p>
           <a class="map" href="https://uri.amap.com/search?keyword=西溪湿地北门&amp;city=杭州">高德地图 · 西溪湿地北门 ↗</a>
           <div class="day-photos">
@@ -93,6 +209,23 @@
               <figcaption>西溪湿地 · 古民居</figcaption>
             </figure>
           </div>
+          <section class="day-food" aria-labelledby="food-27">
+            <h4 id="food-27">这天吃什么</h4>
+            <div class="meal">
+              <figure>
+                <img src="fish-balls.jpg" width="960" height="640" alt="清汤中盛着白色鱼圆、青菜和香菇" loading="lazy">
+                <figcaption>三鲜鱼圆 · AI 菜品示意</figcaption>
+              </figure>
+              <div>
+                <p class="meal-time">午饭 · 河渚街折返前</p>
+                <h5>蒋村酒楼（河渚街店）</h5>
+                <p class="meal-address">西溪湿地河渚街 C1-21 号</p>
+                <p>先问有没有<strong>三鲜鱼圆</strong>。想尝湿地边的家常菜，可以加一份蒋村土扎肉或当季蔬菜。吃完沿福堤返回北门。</p>
+                <a href="https://uri.amap.com/search?keyword=蒋村酒楼河渚街店&amp;city=杭州">查位置 ↗</a>
+                <a href="https://gs.ctrip.com/html5/you/foods/fooddetail/14/5142932.html">店铺与菜品 ↗</a>
+              </div>
+            </div>
+          </section>
         </div>
       </article>
 
@@ -105,7 +238,7 @@
         <div class="day-body">
           <p class="path">灵隐飞来峰 → 冷泉溪与石刻 → 灵隐寺 → 龙井村</p>
           <p><strong>09:30–12:00</strong> 按预约时段进灵隐飞来峰，沿冷泉溪在山脚看石刻、泉水和林木，再到灵隐寺。普通游客须至少提前一天实名预约，带预约时所用的有效证件原件。免费名额在「杭州灵隐飞来峰」官方小程序查看。<a class="ref" href="https://hznews.hangzhou.com.cn/chengshi/content/2026-01/26/content_9168669.htm">灵隐预约公告 ↗</a></p>
-          <p><strong>12:30–15:30</strong> 吃完午饭，从灵隐乘车到龙井村。沿村路走到茶园边，选一段平缓的茶坡看茶垄，再找家有室内座的店喝杯龙井。碰上飞来峰约满，上午改在茅家埠水岸散步，中午照常往龙井村走。</p>
+          <p><strong>12:30–15:30</strong> 从灵隐乘车到龙井村，在村口一带吃午饭。饭后沿村路走到茶园边，选一段平缓的茶坡看茶垄，再找家有室内座的店喝杯龙井。碰上飞来峰约满，上午改在茅家埠水岸散步，中午照常往龙井村走。</p>
           <p class="backup"><strong>雨天备选</strong> 午后去中国茶叶博物馆双峰馆区，地址是龙井路 88 号。双峰通常周二闭馆，周一可安排。<a class="ref" href="https://www.teamuseum.cn/mobile/basicIntroduction.htm">茶博参观指南 ↗</a></p>
           <a class="map" href="https://uri.amap.com/search?keyword=灵隐飞来峰景区&amp;city=杭州">高德地图 · 灵隐飞来峰 ↗</a>
           <a class="map" href="https://uri.amap.com/search?keyword=杭州龙井村&amp;city=杭州">高德地图 · 龙井村 ↗</a>
@@ -123,6 +256,23 @@
               <figcaption>龙井茶区 · 茶坡实景</figcaption>
             </figure>
           </div>
+          <section class="day-food" aria-labelledby="food-28">
+            <h4 id="food-28">这天吃什么</h4>
+            <div class="meal">
+              <figure>
+                <img src="longjing-prawns.jpg" width="960" height="638" alt="白瓷盘里的龙井茶叶炒虾仁" loading="lazy">
+                <figcaption>龙井虾仁 · 同款菜式实拍</figcaption>
+              </figure>
+              <div>
+                <p class="meal-time">午饭 · 抵达龙井村后</p>
+                <h5>龙井壹号·龙井菜馆</h5>
+                <p class="meal-address">西湖区龙井村 1 号</p>
+                <p>点<strong>龙井虾仁</strong>配一盘时蔬。虾仁清鲜，龙井的香味比较淡。吃完沿村路去茶园，喝茶可以留到散步之后。</p>
+                <a href="https://ditu.amap.com/place/B023B09I4R">查位置 ↗</a>
+                <a href="https://touch.go.qunar.com/poi/3314792">店铺与菜品 ↗</a>
+              </div>
+            </div>
+          </section>
         </div>
       </article>
 
@@ -135,7 +285,7 @@
         <div class="day-body">
           <p class="path">鼓楼 → 晓霞弄 → 吴山城隍阁一带 → 原路下山 → 大马弄与察院前巷 → 清河坊</p>
           <p><strong>09:00–10:30</strong> 行李先寄在酒店。从鼓楼附近的晓霞弄上吴山，走到城隍阁一带看山林和城景。腿脚有余力再往江湖汇观亭走一点。按原路下山，路线好认，也容易控制返程时间。<a class="ref" href="https://hzdaily.hangzhou.com.cn/dskb/2025/07/12/article_detail_2_20250712B011.html">晓霞弄上山走法 ↗</a></p>
-          <p><strong>10:30–12:00</strong> 下山到大马弄和察院前巷逛菜摊、看冬晒酱货。再从鼓楼沿中山中路走一小段南宋御街，转进河坊街，看看老字号铺面，买块定胜糕或一份葱包烩。想吃正餐就把时间留给方老大面（江城路店）的拌川，之后取行李去车站或机场。<a class="ref" href="https://gs.ctrip.com/html5/you/foods/fooddetail/2015167/18657230.html">方老大面店铺信息 ↗</a></p>
+          <p><strong>10:30–12:00</strong> 下山到大马弄和察院前巷逛菜摊、看冬晒酱货。再从鼓楼沿中山中路走一小段南宋御街，转进河坊街看看老字号铺面。想在街上吃一口或坐下来吃面，可以从下方选一项，留足取行李和返程的时间。</p>
           <p class="backup"><strong>雨天备选</strong> 山道台阶湿滑时，保留鼓楼和山脚老巷，找家店吃午饭再出发。</p>
           <a class="map" href="https://uri.amap.com/search?keyword=杭州晓霞弄&amp;city=杭州">高德地图 · 晓霞弄 ↗</a>
           <a class="map" href="https://uri.amap.com/search?keyword=杭州大马弄&amp;city=杭州">高德地图 · 大马弄 ↗</a>
@@ -153,6 +303,37 @@
               <figcaption>清河坊 · 河坊街</figcaption>
             </figure>
           </div>
+          <section class="day-food" aria-labelledby="food-29">
+            <h4 id="food-29">这天吃什么</h4>
+            <div class="meal">
+              <figure>
+                <img src="scallion-wrap.jpg" width="960" height="960" alt="杭州小吃葱包桧，薄饼包着葱和油条" loading="lazy">
+                <figcaption>葱包桧 · 同款菜式实拍</figcaption>
+              </figure>
+              <div>
+                <p class="meal-time">小吃 · 逛清河坊时</p>
+                <h5>叶大姐葱包桧（河坊街店）</h5>
+                <p class="meal-address">上城区后市街 23 号由义弄</p>
+                <p>有营业就买一份现压的<strong>葱包桧</strong>，薄饼卷油条和小葱，趁热吃。店休就留在河坊街找现做摊，或买块定胜糕。</p>
+                <a href="https://www.amap.com/place/B0MUFGFKWS">查位置 ↗</a>
+                <a href="https://hzdaily.hangzhou.com.cn/dskb/2025/04/11/article_detail_2_20250411A041.html">街坊小店报道 ↗</a>
+              </div>
+            </div>
+            <div class="meal">
+              <figure>
+                <img src="banchuan.jpg" width="960" height="640" alt="番茄腰花拌川配煎蛋" loading="lazy">
+                <figcaption>番茄腰花拌川 · 同款菜式实拍</figcaption>
+              </figure>
+              <div>
+                <p class="meal-time">午饭备选 · 返程时间宽裕时</p>
+                <h5>方老大面（江城路店）</h5>
+                <p class="meal-address">上城区江城路 629 号</p>
+                <p>点一碗<strong>腰花茄汁拌川</strong>，酸香的番茄浇头拌进面里。排队长就近找面馆，把时间留给取行李。</p>
+                <a href="https://uri.amap.com/search?keyword=方老大面江城路店&amp;city=杭州">查位置 ↗</a>
+                <a href="https://gs.ctrip.com/html5/you/foods/fooddetail/2015167/18657230.html">店铺与菜品 ↗</a>
+              </div>
+            </div>
+          </section>
         </div>
       </article>
     </section>
@@ -216,8 +397,13 @@
         <li><a href="https://commons.wikimedia.org/wiki/File:Hangzhou_Lingyin-Temple_20161003.jpg">灵隐寺大雄宝殿</a> · Tyg728 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
         <li><a href="https://commons.wikimedia.org/wiki/File:杭州鼓楼.jpg">杭州鼓楼</a> · 钉钉 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
         <li><a href="https://commons.wikimedia.org/wiki/File:Hefang_Street,_Hangzhou.jpg">河坊街</a> · 钉钉 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pian'erchuan_noodles_at_Kuiyuanguan_(20190807110615).jpg">奎元馆片儿川</a> · N509FZ · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Longjing_prawns_in_Hangzhou_Restaurant_2015-07.JPG">龙井虾仁</a> · 猫猫的日记本 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:葱包桧.jpg">葱包桧</a> · Gu0427 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Banchuan_with_pork_kidney,_tomato_sauce_and_egg_(20191115134400).jpg">番茄腰花拌川</a> · N509FZ · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li>三鲜鱼圆 · AI 生成的菜品示意图</li>
       </ul>
-      <p>图片使用缩小版本，页面按容器裁切。资料核对于 2026 年 12 月 23 日。</p>
+      <p>图片使用缩小版本，页面按容器裁切。餐厅与菜品资料核对于 2026 年 12 月 24 日，营业与出品以门店当天为准。</p>
     </details>
     <a href="#top">回到顶部 ↑</a>
   </footer>
@@ -228,6 +414,32 @@
     }
     addEventListener('hashchange', revealSource);
     revealSource();
+  </script>
+  <script>
+    const map = document.querySelector('.route-map');
+    const filters = map.querySelector('.route-filters');
+    const viewport = map.querySelector('.map-viewport');
+    const zoom = map.querySelector('.map-zoom');
+    filters.hidden = false;
+    zoom.hidden = false;
+    zoom.addEventListener('click', () => {
+      const expanded = viewport.classList.toggle('map-zoomed');
+      zoom.setAttribute('aria-pressed', String(expanded));
+      zoom.textContent = expanded ? '缩小地图' : '放大地图';
+      if (expanded) viewport.tabIndex = 0;
+      else viewport.removeAttribute('tabindex');
+    });
+    filters.addEventListener('click', (event) => {
+      const selected = event.target.closest('button[data-route]');
+      if (!selected) return;
+      filters.querySelectorAll('button').forEach((button) => {
+        button.setAttribute('aria-pressed', String(button === selected));
+      });
+      map.querySelectorAll('[data-map-route]').forEach((line) => {
+        line.classList.toggle('route-muted', selected.dataset.route !== 'all' &&
+          selected.dataset.route !== line.dataset.mapRoute);
+      });
+    });
   </script>
 </body>
 </html>
