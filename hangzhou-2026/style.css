@@ -109,17 +109,7 @@ h1 span { color: var(--rust); }
 .path { color: var(--green); font-weight: 700; }
 .map { display: inline-block; margin-top: .8rem; font-size: .9rem; }
 .ref { font-size: .85em; }
-.food-grid, .notes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.food-grid article {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: clamp(1rem, 2.8vw, 1.8rem);
-  border-top: 3px solid #9d6c53;
-  background: #efeade;
-}
-.food-grid h3 { margin: .45rem 0 .75rem; }
-.food-grid a { margin-top: auto; padding-top: .8rem; font-size: .88rem; }
+.notes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .notes { border-block: 1px solid var(--line); padding-block: 1.6rem; }
 .notes-grid { margin-top: 1rem; gap: 1.5rem; }
 .notes strong { display: block; color: var(--green); }
@@ -130,7 +120,7 @@ h1 span { color: var(--rust); }
 
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 36px); }
-  .hero, .day, .food-grid, .notes-grid { grid-template-columns: 1fr; }
+  .hero, .day, .notes-grid { grid-template-columns: 1fr; }
   .cover { min-height: 0; aspect-ratio: 16 / 10; }
   .day-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .day-nav a:nth-child(3) { border-left: 0; }
@@ -145,7 +135,7 @@ h1 span { color: var(--rust); }
   .hero-copy { padding: 0; }
   .cover, .masthead, .button, .day-nav, .footer > a { display: none; }
   .section { margin-block: 1.5rem; }
-  .day, .food-grid article, .notes-grid p { break-inside: avoid; }
+  .day, .notes-grid p { break-inside: avoid; }
 }
 
 .day-body .backup {
@@ -171,14 +161,6 @@ h1 span { color: var(--rust); }
   object-fit: cover;
 }
 .day-photos figcaption { padding: .4rem .7rem; font-size: .8rem; color: var(--muted); }
-
-.old-town {
-  margin-top: -1rem;
-  padding: clamp(1rem, 4vw, 2.25rem);
-  background: #ebe9dc;
-}
-.old-town h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
-.old-town a { font-size: .85rem; }
 
 @media print {
   .day-photos figure { break-inside: avoid; }
