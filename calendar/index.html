@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5fb">
+  <title>日序 · 个人日历</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"><span></span></span>
+        <span>日序 <small>个人日历</small></span>
+      </div>
+      <div class="account">
+        <span id="account-name" hidden></span>
+        <button id="sign-out" class="button" type="button" hidden>退出登录</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="login" class="panel login" aria-labelledby="login-title" hidden>
+      <h1 id="login-title">登录日历</h1>
+      <p>用同一个账号登录，即可在新浏览器中找回事件。</p>
+      <form id="login-form" class="form">
+        <label>邮箱<input name="email" type="email" autocomplete="username" required></label>
+        <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+        <p id="login-error" class="error" role="alert"></p>
+        <button class="button primary" type="submit">登录</button>
+      </form>
+    </section>
+    <section id="workspace" aria-label="个人日历" hidden>
+      <div class="intro">
+        <div>
+          <p id="today-label" class="eyebrow"></p>
+          <h1>我的日历</h1>
+        </div>
+        <button id="add-event" class="button primary" type="button"><span aria-hidden="true">＋</span> 新建事件</button>
+      </div>
+      <p id="preview-note" class="preview-note" hidden>演示模式 · 页面刷新后会重置。连接云端后，事件会保存在你的账号中。</p>
+      <div class="layout">
+        <section class="panel calendar" aria-labelledby="month-title">
+          <div class="calendar-toolbar">
+            <h2 id="month-title" aria-live="polite"></h2>
+            <div class="month-controls">
+              <button id="go-today" class="button" type="button">今天</button>
+              <button id="prev-month" class="button arrow" type="button" aria-label="上个月">‹</button>
+              <button id="next-month" class="button arrow" type="button" aria-label="下个月">›</button>
+            </div>
+          </div>
+          <div class="weekdays" aria-hidden="true"><span>周一</span><span>周二</span><span>周三</span><span>周四</span><span>周五</span><span>周六</span><span>周日</span></div>
+          <div id="dates" class="dates" role="group" aria-label="月历日期"></div>
+        </section>
+        <section class="panel agenda" aria-labelledby="agenda-title">
+          <div class="agenda-heading">
+            <p class="eyebrow">当日安排</p>
+            <h2 id="agenda-title"></h2>
+            <p id="agenda-weekday"></p>
+          </div>
+          <div id="agenda-body" class="agenda-body"></div>
+          <div class="agenda-footer">
+            <span class="dot important" aria-hidden="true"></span> 重要事件
+          </div>
+        </section>
+      </div>
+    </section>
+    <div class="status-bar">
+      <p id="status" role="status">正在打开日历…</p>
+      <button id="reload-events" class="button" type="button" hidden>刷新事件</button>
+    </div>
+    <noscript><p>请启用 JavaScript 使用日历。</p></noscript>
+  </main>
+  <dialog id="event-dialog" aria-labelledby="event-dialog-title">
+    <form id="event-form" class="form">
+      <header class="dialog-heading">
+        <h2 id="event-dialog-title"></h2>
+        <button id="close-dialog" class="button arrow" type="button" aria-label="关闭">×</button>
+      </header>
+      <label>事件名称<input name="title" type="text" maxlength="100" required autofocus></label>
+      <label>日期<input name="event_date" type="date" min="0001-01-01" max="9999-12-31" required></label>
+      <label>备注 <span class="optional">选填</span><textarea name="notes" maxlength="1000" rows="3"></textarea></label>
+      <label class="checkbox"><input name="important" type="checkbox">标记为重要</label>
+      <p id="event-error" class="error" role="alert"></p>
+      <div class="dialog-actions">
+        <button id="delete-event" class="button danger" type="button" hidden>删除事件</button>
+        <button id="save-event" class="button primary" type="submit">保存事件</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
